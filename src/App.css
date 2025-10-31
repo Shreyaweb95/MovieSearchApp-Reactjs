@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto+Slab:100,300,400,700");
+@import url("https://fonts.googleapis.com/css?family=Raleway:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i");
+
+* {
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+:root {
+    --font-roboto: "Roboto Slab", serif;
+    --font-raleway: "Raleway", sans-serif;
+}
+
+body {
+    font-family: var(--font-roboto);
+    background: #780206;
+    background: -webkit-linear-gradient(to right, #582c63, #552c2e);
+    background: linear-gradient(to right, #582c63, #552c2e);
+    transition: background 0.8s ease-in-out;
+
+}
+.app {
+    padding: 4rem;
+    color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+h1 {
+    font-size: 3rem;
+    letter-spacing: 0.7px;
+    background: linear-gradient(90deg,
+            rgb(255, 255, 255) 0%,
+            rgba(249, 211, 180, 0) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    width: fit-content;
+}
+.search {
+    width: 71%;
+    margin: 4rem 0 5rem 11rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1.75rem;
+    border-radius: 3rem;
+    background: #1f2123;
+    -webkit-box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;
+    box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;
+}
+.search input {
+    flex: 1;
+    border: none;
+    font-size: 1.5rem;
+    font-family: var(--font-raleway);
+    font-weight: 500;
+    padding-right: 1rem;
+    outline: none;
+    color: #a1a1a1;
+    background: #1f2123;
+    padding: "10px";
+    width: 550px  
+}
+.search img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.img-poster{
+    width:50px;
+    height: 300px;
+}
+
+.container {
+    width: 100%;
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-15px);
+}
+.Shimmer-card-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.shimmer-card{
+    margin: 20px;
+    background-color: #f0f0f0;
+    height: 400px;
+    width: 200px;
+
+}
+.spinner {
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-top: 4px solid #ffcc00; /* color of spinner */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 600px) {
+    body {
+    /* Add a new gradient for mobile/tablet */
+    background: linear-gradient(to bottom right, #061161, #780206);
+  }
+    .app {
+        padding: 2rem 1rem;
+    }
+
+    .search {
+        width: 100%;
+        max-width: 400px;
+        padding: 0.75rem;
+       margin: 0 auto;
+       display: flex;
+       justify-content: center;
+       align-items: center;     
+    }
+
+    .search input {
+        width: 100%;
+        font-size: 1rem;
+    }
+ h1 {
+        font-size: 1.25rem;
+        text-align: center;
+        padding: 1rem;
+    }
+  .img-poster {
+        width: 100%;
+        height:auto;
+        max-height: 180px;
+        object-fit: cover;
+    }
+    .container {
+        display: grid;
+    grid-template-columns: 1fr; /* single column */
+    gap: 1rem;
+    padding: 1rem;
+   
+  }
+
+    .card {
+    font-size: 0.9rem;
+    padding: 1rem;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+  }
+  .card:hover {
+  transform: translateY(-8px);
+}
+}
+
+@media screen and (max-width: 400px) {
+     body {
+    /* Add an even lighter or simpler gradient for small mobile */
+    background: linear-gradient(to bottom right, #061161, #780206);
+  }
+    .app {
+        padding: 2rem 1rem;
+    }
+
+    h1 {
+        font-size: 1.25rem;
+        text-align: center;
+        padding: 1rem;
+    }
+    .search {
+        padding: 0.75rem,1rem;
+        width: 100%;
+       margin: 0 auto;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+    }
+
+    .search input {
+        font-size: 1rem;
+        width: 100%;
+    }
+    .img-poster {
+        width: 100%;
+        height: auto;
+        max-height: 250px;
+        object-fit: cover;
+    }
+.container{
+    display: grid;
+ grid-template-columns: 1fr;
+    gap: 0.8rem;
+    padding: 1rem;
+  }
+
+  .card {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+  }
+  .card:hover {
+  transform: translateY(-8px);
+}
+}
